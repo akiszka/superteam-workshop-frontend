@@ -9,9 +9,12 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@reown/appkit": "^1.8.19",
+    "@reown/appkit-adapter-solana": "^1.8.19",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "@coral-xyz/anchor": "^0.31.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
